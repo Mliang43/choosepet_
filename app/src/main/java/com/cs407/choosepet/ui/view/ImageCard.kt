@@ -1,4 +1,4 @@
-package com.cs407.choosepet.ui.view
+package com.cs407.choosepet.ui.view.com.cs407.choosepet.ui.view
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
